@@ -1,0 +1,88 @@
+:root {
+  /* Primary Colors */
+  --blue-200: hsl(193, 38%, 86%);
+  --green-300: hsl(150, 100%, 66%);
+
+  /* Neutral Colors */
+  --blue-600: hsl(216, 19%, 38%);
+  --blue-900: hsl(217, 19%, 24%);
+  --blue-950: hsl(218, 23%, 16%);
+}
+*{
+  font-family: 'Manrope', sans-serif;
+  box-sizing: border-box;
+  padding: 0;
+  margin: 0;
+}
+body{
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background-color: hsl(218, 23%, 16%);
+  flex-direction: column;
+  gap: 3rem;
+}
+.advice-card{
+  width: 540px;
+  background-color: hsl(217, 19%, 24%);
+  border-radius: 1rem;
+  position: relative;
+}
+.card-container{
+  padding: 2rem 3rem;
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: space-between;
+  gap: 2rem;
+}
+p{
+  color: hsl(150, 100%, 66%);
+  text-transform: uppercase;
+  letter-spacing: 4px;
+  font-size: 12px;
+}
+h2{
+  color: hsl(193, 38%, 86%);
+  font-size: 28px;
+  font-weight: 800;
+}
+picture img{
+  width: 100%;
+  max-width: 100%;
+  margin-bottom: 1rem;
+}
+button{
+  position: absolute;
+  bottom: -30px;
+  background-color: hsl(150, 100%, 66%);
+  border: none;
+  padding: 1rem;
+  border-radius: 50%;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+button:hover{
+  filter: drop-shadow(0 0 0.75rem hsl(150, 100%, 66%));
+  transition: all 0.2s ease-out;
+}
+@media screen and (max-width:375px) {
+  .advice-card{
+    width: 325px;
+  }
+}
+
+.attribution {
+  color: hsl(216, 19%, 38%);
+  font-size: 12px;
+  text-align: center;
+  margin-top: 2rem; 
+}
+
+.attribution a {
+  color: hsl(150, 100%, 66%);
+}
